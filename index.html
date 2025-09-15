@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flyou - Passagens Aéreas, Hospedagens, Passeios e Pacotes</title>
+    <link rel="icon" href="./img/simbolo-flyou.png">
+    <link rel="stylesheet" href="./lib/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="d-flex  align-items-center justify-content-between">
+                <a href="#">
+                    <img class="logotipo" src="./img/logotipo-flyou.png" alt="Flyou">
+                </a>
+                <nav>
+                    <ul class="d-flex list-unstyled mb-0">
+                        <li class="d-flex align-items-center me-4">
+                            <img class="header-icons me-1" src="./img/passagens.png" alt="Comprar Passagem">
+                            <a class="text-decoration-none  ms-1" href="#">Comprar Passagem</a>
+                        </li>
+                        <li class="d-flex align-items-center me-4">
+                            <img class="header-icons me-1" src="./img/hospedagem.png" alt="Hospedagens">
+                            <a class="text-decoration-none  ms-1" href="#">Hospedagens</a>
+                        </li>
+                        <li class="d-flex align-items-center me-4">
+                            <img class="header-icons me-1" src="./img/passeios.png" alt="Passeios">
+                            <a class="text-decoration-none  ms-1" href="#">Passeios</a>
+                        </li>
+                        <li class="d-flex align-items-center me-4">
+                            <img class="header-icons me-1" src="./img/pacotes.png" alt="Pacotes">
+                            <a class="text-decoration-none  ms-1" href="#">Pacotes</a>
+                        </li>
+                        <li class="d-flex align-items-center me-4">
+                            <img class="header-icons me-1" src="./img/login.png" alt="Login">
+                            <a class="text-decoration-none  ms-1" href="#">Login</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+        </div>
+    </header>
+    <div class="carousel carousel-fade slide" data-bs-ride="carousel" id="carousel-home">
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="5000">
+                <div class="carousel-bg" style="background-image: url('./img/banner-1.jpg');"></div>
+            </div>
+            <div class="carousel-item" data-bs-interval="5000">
+                <div class="carousel-bg" style="background-image: url('./img/banner-2.jpg');"></div>
+            </div>
+            <div class="carousel-item" data-bs-interval="5000">
+                <div class="carousel-bg" style="background-image: url('./img/banner-3.jpg');"></div>
+            </div>
+            <div class="carousel-item" data-bs-interval="5000">
+                <div class="carousel-bg" style="background-image: url('./img/banner-4.jpg');"></div>
+            </div>
+            <div class="carousel-item" data-bs-interval="5000">
+                <div class="carousel-bg" style="background-image: url('./img/banner-5.jpg');"></div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel-home" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel-home" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+    <section>
+        <div class="container">
+            <h2 class="fw-bold mt-4">Viaje mais pagando menos com nossos pacotes exclusivos!</h2>
+        </div>
+    </section>
+
+    <script src="./lib/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
